@@ -7,7 +7,7 @@
 * The solution was to establish a more structured and consistent employee onboarding process in Active Directory and ensure users received access based on their job roles. I created a department-based OU structure, organized users into security groups, and provisioned user accounts. I also simulated a mock ticket where a user was provisioned the incorrect level of access.
 
 ## Video Walkthrough
-[Walkthrough] (https://www.loom.com/share/fe52595cd2f64efd8b64eb4e00dbbcd7)
+[Walkthrough](https://www.loom.com/share/fe52595cd2f64efd8b64eb4e00dbbcd7)
 
 ## Tools Used
 * Windows Server
